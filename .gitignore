@@ -37,3 +37,7 @@ pgdata/
 # Backend local database volumes / files
 *.db
 *.sqlite
+
+# IDE Markdown artifacts
+/implementation_plan.md
+/walkthrough.md
