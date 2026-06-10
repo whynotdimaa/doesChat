@@ -6,4 +6,7 @@ client = TestClient(app)
 def test_read_root():
     response = client.get("/")
     assert response.status_code == 200
-    assert response.json() == {"message": "Welcome to the docsChat API", "docs": "/docs"}
+    res_data = response.json()
+    assert res_data["name"] == "docsChat"
+    assert "hybrid-search" in res_data["features"]
+    assert res_data["docs"] == "/api/v1/docs"

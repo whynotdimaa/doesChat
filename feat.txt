@@ -1,3 +1,8 @@
+10. 🐳 Повна докеризація (Multi-container setup) та Named Volumes для кешу моделей
+9. 🧠 Token-aware Semantic Chunker — розумне розбиття по межах речень з контролем токенів (tiktoken)
+8. 📊 Structured JSON Logging (structlog) — готовий логінг для Datadog/ELK
+7. 📈 Експоненційне згладжування рангів (Rank Decay) + Star Rating для джерел
+6. ⚡ SSE (Server-Sent Events) Streaming — потокова передача токенів у реальному часі (typewriter effect)
 5. 🔄 Query Condenser (Конденсатор та переписування запитів)
 4. 📊 Stats + Rerank badge в UI
 3. 💬 Multi-turn Conversation
