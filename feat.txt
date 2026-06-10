@@ -1,0 +1,7 @@
+5. 🔄 Query Condenser (Конденсатор та переписування запитів)
+4. 📊 Stats + Rerank badge в UI
+3. 💬 Multi-turn Conversation
+2. 🎯 Cross-encoder Reranking
+1. 🔀 Гібридний пошук (Vector + BM25)
+
+
